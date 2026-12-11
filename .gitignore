@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Security logs and raw evidence
+*.log
+*.pcap
+*.pcapng
+raw-evidence/
+quarantine/
+
+# Configuration backups
+*.bak
+*.bak-*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Antivirus test files
+eicar*
