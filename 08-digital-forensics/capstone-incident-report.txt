@@ -1,0 +1,1 @@
+LAB-SCANNER scanned LXU01, caused failed SSH logins, and was followed by a monitored file change. Wazuh correlated 12 events. The test file was deleted and monitoring stayed connected.

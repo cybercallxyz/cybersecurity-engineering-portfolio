@@ -1,0 +1,21 @@
+Exercise 8 - Suricata Network IDS Detection
+Date: 2026-10-07
+Sensor: LXU01
+Sensor IP: LAB-ENDPOINT
+Monitored interface: eno1
+Scanning system: CYSA-Ubuntu-Docker
+Source IP: LAB-SCANNER
+Scanning tool: Nmap 7.94SVN
+Scan type: SYN scan, service detection, and OS detection
+Ports scanned: TCP 1-1000
+Open port discovered: TCP 22 SSH
+Suricata version: 6.0.4
+Suricata alerts: 4
+Signature ID: 2200025
+Signature: SURICATA ICMPv4 unknown code
+Classification: Generic Protocol Command Decode
+Priority: 3
+Assessment: Nmap OS detection generated unusual ICMP probes
+Classification result: True positive from an authorized security test
+Impact: No compromise; reconnaissance activity only
+Disposition: Closed after validation; evidence preserved
